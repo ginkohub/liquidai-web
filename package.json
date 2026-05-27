@@ -1,0 +1,55 @@
+{
+	"name": "@ginkohub/liquidai-web",
+	"version": "0.0.1",
+	"private": true,
+	"description": "Unofficial Liquid AI Playground API client",
+	"type": "module",
+	"main": "./src/index.js",
+	"types": "./src/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./src/index.d.ts",
+			"import": "./src/index.js",
+			"default": "./src/index.js"
+		},
+		"./package.json": "./package.json"
+	},
+	"bin": {
+		"liquidai": "bin/liquidai.js"
+	},
+	"engines": {
+		"node": ">=18"
+	},
+	"files": [
+		"src",
+		"bin"
+	],
+	"license": "MPL-2.0",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/ginkohub/liquidai-web.git"
+	},
+	"bugs": {
+		"url": "https://github.com/ginkohub/liquidai-web/issues"
+	},
+	"keywords": [
+		"liquid-ai",
+		"liquid-foundation-models",
+		"lfm",
+		"ai",
+		"api-client"
+	],
+	"directories": {
+		"test": "test"
+	},
+	"scripts": {
+		"lint": "biome check --write src/ bin/",
+		"format": "biome format --write src/ bin/",
+		"check": "biome check src/ bin/"
+	},
+	"author": "",
+	"homepage": "https://github.com/ginkohub/liquidai-web#readme",
+	"devDependencies": {
+		"@biomejs/biome": "2.4.15"
+	}
+}
